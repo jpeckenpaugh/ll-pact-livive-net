@@ -1,0 +1,17 @@
+[package]
+name = "pact-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "wasm32 cdylib shim around the no_std pact-core restorer"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pact-core = { path = "../pact-core" }
+nsc = { path = "../nsc" }
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true

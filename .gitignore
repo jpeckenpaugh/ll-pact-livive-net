@@ -1,0 +1,16 @@
+# build outputs
+/codec/nsc/target/
+/codec/pact-core/target/
+/codec/pact-wasm/target/
+
+# generated binary artifacts (not committed yet)
+*.pact
+*.bin
+*.zip
+*.wasm
+*.rlib
+
+# local scratch
+/codec/nsc/nsc_out/
+/tmp/
+.DS_Store

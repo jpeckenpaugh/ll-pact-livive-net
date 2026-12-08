@@ -1,0 +1,15 @@
+[package]
+name = "pact-core"
+version = "0.1.0"
+edition = "2021"
+description = "no_std PACT/0.1 decoder + canonical JSON emitter + lazy SHA sidecar hydration"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+# Reuse the no_std DEFLATE inflater / ZIP reader from the NSC codec crate.
+nsc = { path = "../nsc" }
+
+[profile.release]
+panic = "abort"

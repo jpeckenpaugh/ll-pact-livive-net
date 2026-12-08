@@ -1,0 +1,25 @@
+{
+  "format": "PACT/0.1",
+  "source_rows": 2690,
+  "columns": [
+    "repo_id",
+    "sha",
+    "author_ts",
+    "committer_ts",
+    "parent_count",
+    "is_merge",
+    "is_bot",
+    "message",
+    "additions",
+    "deletions",
+    "files_changed",
+    "tree_sha"
+  ],
+  "main": "commit_event.pact",
+  "sha_sidecar": "sha_sidecar.bin",
+  "sha_sidecar_sha256": "fa26bb0d5f04c34cf9dbeb7459379b4f9e77fcede308bf3cc3a7729319b717b5",
+  "sha_count": 5324,
+  "symbol_count": 65,
+  "word_count": 4299,
+  "combo_count": 123
+}
