@@ -1,0 +1,7 @@
+services:
+  pact:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../config:/app/config:ro

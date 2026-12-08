@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Test nsc
+        run: cargo test --manifest-path codec/nsc/Cargo.toml --locked
+      - name: Test pact-core
+        run: cargo test --manifest-path codec/pact-core/Cargo.toml --locked
+      - name: Check pact-wasm
+        run: cargo test --manifest-path codec/pact-wasm/Cargo.toml --locked

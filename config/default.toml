@@ -1,0 +1,10 @@
+# Default configuration for ll-pact-livive-net
+
+[pact]
+version = "0.2"
+canonical_json = true
+verify_sidecar_sha256 = true
+
+[nsc]
+level = 5
+zip_interop = true
